@@ -17,7 +17,7 @@ const musicSchoolContent = [
     title: "Hands-On Learning",
     description:
       "Engage in practical projects and real-world applications to solidify your understanding and skills.",
-  }
+  },
 ];
 
 function WhyChooseUs() {
@@ -25,7 +25,7 @@ function WhyChooseUs() {
     <div>
       <StickyScroll content={musicSchoolContent} />
     </div>
-  )
+  );
 }
 
-export default WhyChooseUs
+export default WhyChooseUs;

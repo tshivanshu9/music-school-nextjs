@@ -59,12 +59,11 @@ export const BackgroundBeams = React.memo(
     ];
     return (
       <div
-  className={cn(
-    "pointer-events-none absolute inset-0 z-[5] flex h-full w-full items-center justify-center",
-    className,
-  )}
->
-
+        className={cn(
+          "pointer-events-none absolute inset-0 z-[5] flex h-full w-full items-center justify-center",
+          className
+        )}
+      >
         <svg
           className="pointer-events-none absolute z-0 h-full w-full"
           width="100%"
@@ -136,7 +135,7 @@ export const BackgroundBeams = React.memo(
         </svg>
       </div>
     );
-  },
+  }
 );
 
 BackgroundBeams.displayName = "BackgroundBeams";

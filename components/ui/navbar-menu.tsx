@@ -5,8 +5,6 @@ import type { Transition } from "motion/react";
 import { cn } from "@/utils/utils";
 import Link from "next/link";
 
-
-
 const transition: Transition = {
   type: "spring",
   mass: 0.5,
@@ -116,8 +114,9 @@ export const HoveredLink = ({ children, className, ...rest }: any) => {
   return (
     <Link
       {...rest}
-      className={cn("text-neutral-700 dark:text-neutral-200 hover:text-black"
-        ,className
+      className={cn(
+        "text-neutral-700 dark:text-neutral-200 hover:text-black",
+        className
       )}
     >
       {children}
