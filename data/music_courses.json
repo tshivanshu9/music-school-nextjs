@@ -32,7 +32,7 @@
       "duration": "10 weeks",
       "level": "Intermediate",
       "price": 49,
-      "isFeatured": false,
+      "isFeatured": true,
       "image": "/images/courses/music-theory.jpg",
       "slug": "music-production-with-ableton-live"
     }
